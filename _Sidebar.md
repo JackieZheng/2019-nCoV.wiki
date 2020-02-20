@@ -1,0 +1,1 @@
+[查看应用页面](https://jackiezheng.github.io/2019-nCoV/web)
